@@ -1,0 +1,104 @@
+for i in range (1 , 5):
+  print (i)
+
+#while
+i = 1
+while i <= 5 :
+  print (i)
+  i = i +1 
+
+
+for X in range (5):
+  for Y in range (5):
+    print ("*",end= " ")
+  print ()
+
+
+for A in range (1,6):
+  for B in range (6,A,-1):
+    print ("*",end= " ")
+  print ()  
+
+
+
+
+
+
+
+
+
+"""
+welcome to the HDFC bank
+1.withdraw
+2.deposit
+3. check balenc
+4. exit
+"""
+
+balance = 80000
+print ("welcome to the HDFC bank ")
+while True:
+  
+  print ("1.withdraw \n2.deporsit \n3.check banandce \n4.exit" )
+  choice = int(input("enter your choice"))
+  if (choice == 1):
+    withdraw = int(input("Enter Withdraw ammount"))
+    if (withdraw>0 and withdraw < balance):
+      balance = balance - withdraw
+      print("You are amount is secces fully widraw",withdraw)
+      print (" your remening amount is  ",balance)
+    elif(withdraw>balance):
+      print("plz check balance")
+    else:
+      print("balance is not saficent")
+  elif (choice == 2):
+    deporsit = int(input("Enter deporsit amount "))  
+    balance = balance +deporsit 
+    print ("your dioisit ampount is ",deporsit)
+    print ("Your corrnt balace is",balance)
+  elif (choice == 3):
+    print ("your balance is ",balance)
+  elif (choice == 4):
+    print("thank You")
+    break
+  else:
+    print("balance is not saficen")
+
+
+
+
+
+
+"""
+print("Welcome to Our college")
+print(" All the courses are available in our college")
+input("which branch you want to take")
+1.JEE 
+2. NEET
+3. Diploma 
+
+if JEE(CSE, ENTC ,  Electrical, )
+    CSE (pacentage > 80) and  Electrical (Percentage > 60) and ENTC (Percentage > 60) 
+if NEET (BMNS, BAMS, BHMS, BDS, MBBS)
+    BMNS (Min 50% in NEET) 
+if Diploma (Engineering, Medical, Pharmacy, Nursing, Agriculture)
+
+
+
+
+
+
+
+
+
+"""
+
+print ("Welcome to Our college")
+print ("avelebale banches:\n 1. JEE \n 2. NEET \n 3. Diploma")
+
+Branch = str(input("which branch you want to take"))
+if (Branch == "JEE" or branch == "jee"):
+  print ("avelebale Course: \n 1. CSE \n 2. ENTC \n 3. Mecanical")
+  course = str(input("Enter wich course you have choice "))
+  if (course == "CSE"):
+    print("This is a CSE branch")
